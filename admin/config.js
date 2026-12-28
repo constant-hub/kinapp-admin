@@ -1,3 +1,1 @@
-window.KINAPP_CONFIG = {
-   API_URL:"https://kinapp-backend.onrender.com"
-};
+window.KINAPP_API = "https://kinapp-backend.onrender.com";
